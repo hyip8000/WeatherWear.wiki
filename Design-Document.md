@@ -7,11 +7,11 @@ People who are unable to dress well for the weather - you're either feeling too 
 People who are unable to make good judgment on what to best wear based on a given temperature.
 
 ## Experience
-A user goes to the link and sees a landing page, inviting them to log-in or sign-up.
-A user can choose to view previous logs of outfits & temperatures.
-A user is also able to edit information if they (a) forgot to input it the day before (b) input the wrong information.
-A user will be able to view the day's temperature, feels-like, windchill split according to morning (5-11AM), afternoon (12-5PM) and night (6PM-4AM).
-A user is able to filter by temperature ranges to check out previous outfits.
+* A user goes to the link and sees a landing page, inviting them to log-in or sign-up.
+* A user can choose to view previous logs of outfits & temperatures.
+* A user is also able to edit information if they (a) forgot to input it the day before (b) input the wrong information.
+* A user will be able to view the day's temperature, feels-like, windchill split according to morning (5-11AM), afternoon (12-5PM) and night (6PM-4AM).
+* A user is able to filter by temperature ranges to check out previous outfits.
 
 # Technical
 
