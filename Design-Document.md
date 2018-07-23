@@ -16,10 +16,10 @@ People who are unable to make good judgment on what to best wear based on a give
 # Technical
 
 ## Models **(Check)**
-* User: username, password.
-* Main: date, [Log].
-* Weather: [Main], hightemp, lowtemp, windchill, highfeels, lowfeels.
-* Log: date, time, top, bottom, outerwear, others, userfeel.
+* User: username (String), password(String).
+* Main: date (Date/ String), [Log].
+* Weather: [Main], hightemp (String), lowtemp (String), windchill (String), highfeels (String), lowfeels (String).
+* Log: date (String), time (String), top (String), bottom (String), outerwear (String), others (String), userfeel (String).
 
 ## Views
 index.hbs - main page view ||
