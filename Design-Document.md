@@ -17,30 +17,31 @@ People who are unable to make good judgment on what to best wear based on a give
 
 ## Models **(Check)**
 * User: username, password, [weather].
-* Weather: date, [morning: temp, windchill, feelslike], [aftn: temp, windchill, feelslike], [night: temp, windchill, feelslike].
-* Log: date, top, bottom, outerwear, others, image.
+* Main: date, [Log].
+* Weather: [Main], hightemp, lowtemp, windchill, highfeels, lowfeels.
+* Log: date, time, top, bottom, outerwear, others, userfeel.
 
 ## Views
-index.hbs - main page view |
-layout.hbs - general format for all views |
-login.hbs - view for log-in |
-users/ new.hbs - view for sign-up (new user) |
-weather/ today.hbs - general weather details for the whole day, gives user the option to create entry today, gives user the option to find days with similar temperature range |
-weather/ index.hbs - shows monthly (TBC) overview of logs, gives user option to select past records & hopefully edit |
-log/ new.hbs - allows user to key in details for the day |
-weather/ show.hbs: shows user's input and weather details for that specific day |
-weather/ similar.hbs: shows list of filtered dates with user's log |
+index.hbs - main page view ||
+layout.hbs - general format for all views ||
+login.hbs - view for log-in ||
+users/ new.hbs - view for sign-up (new user) ||
+main/ today.hbs - general weather details for the whole day, gives user the option to create entry today, gives user the option to find days with similar temperature range ||
+main/ index.hbs - shows monthly (TBC) overview of logs, gives user option to select past records & hopefully edit ||
+log/ new.hbs - allows user to key in details for the day ||
+main/ show.hbs: shows user's input and weather details for that specific day ||
+main/ similar.hbs: shows list of filtered dates with user's log ||
 log/ edit.hbs: edit user's input for that specific day
 
 ## Routes
 GET for everything but layout and error
 POST ('users/new')
 POST ('login')
-POST ('weather/today')
-POST ('weather/index')
+POST ('main/today')
+POST ('main/index')
 POST ('log/new')
-POST ('weather/show')
-POST ('weather/similar')
+POST ('main/show')
+POST ('main/similar')
 POST ('log/edit')
 
 ## Others
