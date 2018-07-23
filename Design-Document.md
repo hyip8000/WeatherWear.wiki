@@ -16,7 +16,7 @@ People who are unable to make good judgment on what to best wear based on a give
 # Technical
 
 ## Models **(Check)**
-* User model: username, password, [weather].
+* User: username, password, [weather].
 * Weather: date, [morning: temp, windchill, feelslike], [aftn: temp, windchill, feelslike], [night: temp, windchill, feelslike].
 * Log: date, top, bottom, outerwear, others, image.
 
