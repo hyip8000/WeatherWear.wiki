@@ -16,7 +16,7 @@ People who are unable to make good judgment on what to best wear based on a give
 # Technical
 
 ## Models 
-* User: firstname (String), lastname (String), email (String), password(String).
+* User: firstname (String), lastname (String), email (String), password (String).
 * DateLog: [Log], [Weather].
 * Weather: [DateLog], hightemp (String), lowtemp (String), windchill (String), highfeels (String), lowfeels (String).
 * UserInput: date (String), time (String), top (String), bottom (String), outerwear (String), others (String), userfeel (String), [Weather].
